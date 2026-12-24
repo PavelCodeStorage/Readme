@@ -102,7 +102,6 @@ Load and performance testing with JMeter, k6 and Locust.
 - AI Agents for Software Testing
 - MCP (Model Context Protocol)
 - Advanced Playwright Architecture
-- Kubernetes & Cloud Testing
 - LLM-based automation systems
 
 ---
